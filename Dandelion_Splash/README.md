@@ -1,4 +1,4 @@
-# Dandelion — Opening Animation, Create Little “You” & My World Map
+# Dandelion — a travel diary where little “you” keeps living
 
 <p align="center">
   <img src="images/scene1_bloom.png" width="150" alt="Scene 1: the dandelion blooms">
@@ -7,12 +7,15 @@
   <img src="images/scene4_sprout.png" width="150" alt="Scene 4: the seed lands and little you sprouts">
   <img src="images/page2_floral_dress.png" width="150" alt="Page 2: create little you">
   <img src="images/page3_world.png" width="150" alt="Page 3: my world map">
+  <img src="images/page4_poznan.png" width="150" alt="Page 4: Poznań">
 </p>
 
-The first three screens of my app **Dandelion**, made for an iPhone 17 screen (402 × 874 pt).
+The screens of my app **Dandelion**, made for an iPhone 17 screen (402 × 874 pt).
 A dandelion blooms, the name fades in, and one seed flies off to the next page. There it lands
 and turns into **little “you”**, a small travel character that the user dresses and names.
 On page 3 it shows you a 3D map of the world with a dandelion in every place you have been.
+Tapping Poznań opens page 4, the home of little you in that city, with a journal, memories,
+friends and a camera.
 
 **Figma file:** [Dandelion — iPhone 17 frame](https://www.figma.com/design/8xekvq3jQdGKw630Sxp4cS/Untitled?node-id=2-581)
 
@@ -25,6 +28,7 @@ On page 3 it shows you a 3D map of the world with a dandelion in every place you
 
 Below the phone there are **Replay**, **Pause** and a timeline you can drag. When the animation
 ends, page 2 is interactive. Type a name and press **Start the journey** (or the **看地图** button) to open the map.
+The **第四页** button jumps straight to Poznań.
 
 ## Page 1 · Opening animation (60 fps)
 
@@ -84,6 +88,40 @@ A real world map floating in the same teal sea as page 1. Every place I have bee
 Map data: [Natural Earth](https://www.naturalearthdata.com/) (public domain), turned into 3D country
 blocks with Three.js. Countries that cross the 180° line (like Russia) are stitched back together.
 
+## Page 3 update · gold homes
+
+Poznań, Taiyuan and New York, the places I have lived, are pale-gold dandelions; every other place stays white.
+
+## Pages 4–9 · Poznań
+
+<p align="center">
+  <img src="images/page4_journal.png" width="150" alt="The Poznań page with the journal open">
+  <img src="images/page9_write.png" width="150" alt="Writing a diary page">
+  <img src="images/page7_memory.png" width="150" alt="A memory">
+  <img src="images/page6_add_friend.png" width="150" alt="Add a friend">
+  <img src="images/page8_camera.png" width="150" alt="Camera">
+</p>
+
+**Page 4** is little you's home in Poznań: a clay-style 3D scene of the fountain by the library,
+where little you and a friend walk, chat and sit on the bridge at random.
+
+| Part | What it does |
+|---|---|
+| **Journal** (left) | A blue notebook. Tap to open; drag a page to turn to the day before or after; type a month / day / year to fly there. Tap a page to read or write it (page 9). |
+| **Photo strings** (top) | Polaroids on twine. Tap one to open it big with its diary page (page 7). It can be deleted there. |
+| **People** (bottom left) | Your friends. **+** opens page 6: dress them, upload a photo of them, say who they are, how you met, your memories and where they are now. |
+| **Camera** (bottom right) | Page 8: put a photo on the camera screen, write a note, and hang it on the strings. |
+| **The scene** | Will open *little you's day* (next step). |
+
+**The cloud library.** Diary pages, people and photos are saved in a private database that belongs to the
+Claude artifact (`store.js` in the source). Little you will later read it to live its own day.
+This GitHub copy runs without that database, so what you write lasts only until you close the page.
+
+*Photos and the diary entry in this public copy are placeholders; the real ones stay private.*
+
+**Type:** DM Sans for the interface, Playpen Sans for anything written by hand, and the opening
+wordmark's serif (Marcellus) for titles.
+
 ## Process
 
 **1 · Layout.** I drew the layout in Figma: a circle for the flower head, a line for the stem,
@@ -119,6 +157,11 @@ and put the city and country name at the bottom of the screen.
   <img src="images/process/page3_v1_china.png" width="200" alt="Version 1: China panel">
 </p>
 
+**6 · Page 4.** The first version was an aerial map of the square; I changed it to an eye-level view
+that matches my own photo of the fountain, rebuilt in soft clay. The journal went from a flat card to an
+open notebook like the app *Paper*, then to a closed blue hardcover that opens. The photo string became
+real twine with wooden pegs and polaroid frames.
+
 ## Colours
 
 | Part | Colour |
@@ -138,5 +181,5 @@ Wordmark and titles: **Marcellus**.
 |---|---|
 | `index.html` | The whole prototype in one file. |
 | `images/first_screen.svg` | The first screen (dandelion + ground) as editable vectors. |
-| `images/*.png` | Screenshots of each scene and of page 2. |
+| `images/*.png` | Screenshots of each page. |
 | `images/process/` | Earlier versions of pages 2 and 3. |
